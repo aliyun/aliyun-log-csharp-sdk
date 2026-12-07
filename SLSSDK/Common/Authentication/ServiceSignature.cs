@@ -33,7 +33,7 @@ namespace Aliyun.Api.LOG.Common.Authentication
 
         public static ServiceSignature Create()
         {
-            return new HmacSHA1Signature();
+            return new HmacSHA256Signature();
         }
     }
 }
