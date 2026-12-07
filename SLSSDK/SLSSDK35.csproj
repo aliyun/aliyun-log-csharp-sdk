@@ -82,6 +82,7 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Common\Authentication\HmacSHA1Signature.cs" />
+    <Compile Include="Common\Authentication\HmacSHA256Signature.cs" />
     <Compile Include="Common\Authentication\IRequestSigner.cs" />
     <Compile Include="Common\Authentication\ServiceCredentials.cs" />
     <Compile Include="Common\Authentication\ServiceSignature.cs" />

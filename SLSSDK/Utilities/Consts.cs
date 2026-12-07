@@ -76,7 +76,7 @@ namespace Aliyun.Api.LOG.Utilities
         public const String NAME_HEADER_LOG_COUNT = "x-log-count";
         public const String NAME_HEADER_LOG_BODY_RAW_SIZE = "x-log-bodyrawsize";
         public const String NAME_HEADER_SIGMETHOD = "x-log-signaturemethod";
-        public const String VALUE_HEADER_SIGMETHOD = "hmac-sha1";
+        public const String VALUE_HEADER_SIGMETHOD = "hmac-sha256";
         public const String NAME_HEADER_ACS_SECURITY_TOKEN = "x-acs-security-token";
         public const String RESOURCE_SEPARATOR = "/";
         public const String RESOURCE_LOGSTORES = RESOURCE_SEPARATOR + "logstores";
